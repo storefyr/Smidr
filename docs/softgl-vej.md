@@ -37,7 +37,7 @@ bundt** (ikke systemvidt!):
 - `malmfeida-softgl` → `/usr/share/harbour-malmfeida/softgl/lib` (Málmfeida)
 
 Bundterne indeholder libEGL, libGL, libGLESv2, libGLESv1_CM, libglapi,
-swrast_dri.so (llvmpipe) samt ikke-base afhængigheder (libLLVM, libdrm, ...).
+swrast (libgallium-*.so i Mesa 24+, ellers swrast_dri.so) samt ikke-base afhængigheder (libLLVM, libdrm, ...).
 De bygges i CI inde i Sailfish SDK-målet, hvor `mesa-llvmpipe-libEGL` må
 overskrive hybris' libEGL.so.1 i det engangs- byggemål.
 
